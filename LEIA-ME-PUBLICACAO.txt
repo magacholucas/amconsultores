@@ -1,0 +1,22 @@
+AM CONSULTORES — ARQUIVOS DO SITE
+
+Esta pasta contém o código-fonte completo e a versão compilada do site.
+
+Conteúdo principal:
+- app: páginas e estilos do site
+- public: logo e arquivos públicos
+- dist: versão compilada para hospedagem compatível com Cloudflare Workers
+- package.json: configurações e dependências
+
+Para editar ou gerar uma nova versão:
+1. Instale o Node.js 22 ou superior.
+2. Abra um terminal nesta pasta.
+3. Execute: npm install
+4. Execute: npm run build
+
+Contatos configurados no site:
+- E-mail: comercial@amconsultores.com.br
+- WhatsApp: (21) 98914-7942
+
+Site publicado:
+https://am-consultores-ti.andre744335.chatgpt.site
